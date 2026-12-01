@@ -33,7 +33,7 @@ Download the latest release from the maven central repository and add the jar fi
 
 ## Requirements
 
-nytta spring-email is compiled against JDK8+ and has the following required dependencies:
+nytta spring-email is compiled against JDK17+ and Spring 6, and has the following required dependencies:
 
 - nytta email-core
   - thymeleaf
@@ -41,7 +41,7 @@ nytta spring-email is compiled against JDK8+ and has the following required depe
   - gson
   - slf4j
 - spring-context
-- thymeleaf-spring5
+- thymeleaf-spring6
 
 ## Usage
 
