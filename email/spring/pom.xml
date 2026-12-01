@@ -17,6 +17,11 @@
     <description>This module provides spring configuration for the email package</description>
     <url>https://github.com/Timeular/nytta/email/spring</url>
 
+    <properties>
+        <!-- thymeleaf-spring6 and Spring 6 need Java 17 -->
+        <kotlin.compiler.jvmTarget>17</kotlin.compiler.jvmTarget>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>com.timeular.nytta.email</groupId>
@@ -26,13 +31,13 @@
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
-            <version>5.3.30</version>
+            <version>6.2.19</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>org.thymeleaf</groupId>
-            <artifactId>thymeleaf-spring5</artifactId>
-            <version>3.0.15.RELEASE</version>
+            <artifactId>thymeleaf-spring6</artifactId>
+            <version>${thymeleaf.version}</version>
         </dependency>
     </dependencies>
 </project>
